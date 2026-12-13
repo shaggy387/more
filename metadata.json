@@ -1,0 +1,6 @@
+{
+  "name": "MORE BEAUTY",
+  "description": "Realza tu belleza, celebra tu estilo. Participa en el sorteo exclusivo de MORE BEAUTY y conecta con nuestras redes sociales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
