@@ -82,8 +82,16 @@ export const RaffleSection: React.FC = () => {
 
   const steps: StepItem[] = [
     {
+      id: 'facebook',
+      label: 'PASO 1 – FACEBOOK',
+      description: 'Dale Me gusta y sigue nuestra página de Facebook.',
+      buttonLabel: 'SEGUIR EN FACEBOOK',
+      url: SOCIAL_CONFIG.facebookUrl,
+      icon: <FacebookIcon className="w-5 h-5" />,
+    },
+    {
       id: 'tiktok',
-      label: 'PASO 1 – TIKTOK',
+      label: 'PASO 2 – TIKTOK',
       description: 'Síguenos en nuestra cuenta oficial de TikTok.',
       buttonLabel: 'SEGUIR EN TIKTOK',
       url: SOCIAL_CONFIG.tiktokUrl,
@@ -91,19 +99,11 @@ export const RaffleSection: React.FC = () => {
     },
     {
       id: 'instagram',
-      label: 'PASO 2 – INSTAGRAM',
+      label: 'PASO 3 – INSTAGRAM',
       description: 'Síguenos en Instagram.',
       buttonLabel: 'SEGUIR EN INSTAGRAM',
       url: SOCIAL_CONFIG.instagramUrl,
       icon: <InstagramIcon className="w-5 h-5" />,
-    },
-    {
-      id: 'facebook',
-      label: 'PASO 3 – FACEBOOK',
-      description: 'Dale Me gusta y sigue nuestra página de Facebook.',
-      buttonLabel: 'SEGUIR EN FACEBOOK',
-      url: SOCIAL_CONFIG.facebookUrl,
-      icon: <FacebookIcon className="w-5 h-5" />,
     },
   ];
 
@@ -514,7 +514,7 @@ export const RaffleSection: React.FC = () => {
                   {showTermsDetail && (
                     <div className="mt-2.5 rounded-xl bg-[#101515] border border-[#2DD4BF]/22 p-3 text-xs text-[#B3C1C1] leading-relaxed">
                       Para participar es indispensable seguir las cuentas oficiales
-                      de MORE BEAUTY en TikTok, Instagram y Facebook, y registrar
+                      de MORE BEAUTY en Facebook, TikTok e Instagram, y registrar
                       datos reales de contacto. Se permite un registro por persona.
                     </div>
                   )}

@@ -11,6 +11,11 @@ import {
 export const SocialContactSection: React.FC = () => {
   const socialLinks = [
     {
+      name: 'Facebook',
+      url: SOCIAL_CONFIG.facebookUrl,
+      icon: <FacebookIcon className="w-5 h-5" />,
+    },
+    {
       name: 'Instagram',
       url: SOCIAL_CONFIG.instagramUrl,
       icon: <InstagramIcon className="w-5 h-5" />,
@@ -19,11 +24,6 @@ export const SocialContactSection: React.FC = () => {
       name: 'TikTok',
       url: SOCIAL_CONFIG.tiktokUrl,
       icon: <TikTokIcon className="w-5 h-5" />,
-    },
-    {
-      name: 'Facebook',
-      url: SOCIAL_CONFIG.facebookUrl,
-      icon: <FacebookIcon className="w-5 h-5" />,
     },
   ];
 
